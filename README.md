@@ -7,7 +7,7 @@ An end-to-end data analytics project focused on healthcare support tickets, Serv
 
 ## Dashboard Preview
 
-<img width="667" height="374" alt="Healthcare sla analytics" src="https://github.com/user-attachments/assets/a873e420-b0d1-4515-b898-6afb58e21973" />
+<img width="668" height="376" alt="image" src="https://github.com/user-attachments/assets/a2e683c6-0f96-4fb3-a6c0-37c6feb0b2d6" />
 
 
 ## Business Problem
